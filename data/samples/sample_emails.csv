@@ -1,0 +1,241 @@
+id,label,text,label_num
+1,ham,Team meeting starts tomorrow at ten,0
+2,ham,Team meeting is scheduled for Monday,0
+3,ham,Team meeting has moved to room five,0
+4,ham,Team meeting will be held after lunch,0
+5,ham,Team meeting starts at noon today,0
+6,ham,Team meeting has been moved to Friday,0
+7,ham,Team meeting will take place on campus,0
+8,ham,Team meeting is confirmed for next week,0
+9,ham,Team meeting is cancelled this morning,0
+10,ham,Team meeting has a new schedule,0
+11,ham,Project review starts tomorrow at ten,0
+12,ham,Project review is scheduled for Monday,0
+13,ham,Project review has moved to room five,0
+14,ham,Project review will be held after lunch,0
+15,ham,Project review starts at noon today,0
+16,ham,Project review has been moved to Friday,0
+17,ham,Project review will take place on campus,0
+18,ham,Project review is confirmed for next week,0
+19,ham,Project review is cancelled this morning,0
+20,ham,Project review has a new schedule,0
+21,ham,Lunch with colleagues starts tomorrow at ten,0
+22,ham,Lunch with colleagues is scheduled for Monday,0
+23,ham,Lunch with colleagues has moved to room five,0
+24,ham,Lunch with colleagues will be held after lunch,0
+25,ham,Lunch with colleagues starts at noon today,0
+26,ham,Lunch with colleagues has been moved to Friday,0
+27,ham,Lunch with colleagues will take place on campus,0
+28,ham,Lunch with colleagues is confirmed for next week,0
+29,ham,Lunch with colleagues is cancelled this morning,0
+30,ham,Lunch with colleagues has a new schedule,0
+31,ham,Lab session starts tomorrow at ten,0
+32,ham,Lab session is scheduled for Monday,0
+33,ham,Lab session has moved to room five,0
+34,ham,Lab session will be held after lunch,0
+35,ham,Lab session starts at noon today,0
+36,ham,Lab session has been moved to Friday,0
+37,ham,Lab session will take place on campus,0
+38,ham,Lab session is confirmed for next week,0
+39,ham,Lab session is cancelled this morning,0
+40,ham,Lab session has a new schedule,0
+41,ham,Weekly seminar starts tomorrow at ten,0
+42,ham,Weekly seminar is scheduled for Monday,0
+43,ham,Weekly seminar has moved to room five,0
+44,ham,Weekly seminar will be held after lunch,0
+45,ham,Weekly seminar starts at noon today,0
+46,ham,Weekly seminar has been moved to Friday,0
+47,ham,Weekly seminar will take place on campus,0
+48,ham,Weekly seminar is confirmed for next week,0
+49,ham,Weekly seminar is cancelled this morning,0
+50,ham,Weekly seminar has a new schedule,0
+51,ham,Client call starts tomorrow at ten,0
+52,ham,Client call is scheduled for Monday,0
+53,ham,Client call has moved to room five,0
+54,ham,Client call will be held after lunch,0
+55,ham,Client call starts at noon today,0
+56,ham,Client call has been moved to Friday,0
+57,ham,Client call will take place on campus,0
+58,ham,Client call is confirmed for next week,0
+59,ham,Client call is cancelled this morning,0
+60,ham,Client call has a new schedule,0
+61,ham,Group study starts tomorrow at ten,0
+62,ham,Group study is scheduled for Monday,0
+63,ham,Group study has moved to room five,0
+64,ham,Group study will be held after lunch,0
+65,ham,Group study starts at noon today,0
+66,ham,Group study has been moved to Friday,0
+67,ham,Group study will take place on campus,0
+68,ham,Group study is confirmed for next week,0
+69,ham,Group study is cancelled this morning,0
+70,ham,Group study has a new schedule,0
+71,ham,Budget briefing starts tomorrow at ten,0
+72,ham,Budget briefing is scheduled for Monday,0
+73,ham,Budget briefing has moved to room five,0
+74,ham,Budget briefing will be held after lunch,0
+75,ham,Budget briefing starts at noon today,0
+76,ham,Budget briefing has been moved to Friday,0
+77,ham,Budget briefing will take place on campus,0
+78,ham,Budget briefing is confirmed for next week,0
+79,ham,Budget briefing is cancelled this morning,0
+80,ham,Budget briefing has a new schedule,0
+81,ham,Design workshop starts tomorrow at ten,0
+82,ham,Design workshop is scheduled for Monday,0
+83,ham,Design workshop has moved to room five,0
+84,ham,Design workshop will be held after lunch,0
+85,ham,Design workshop starts at noon today,0
+86,ham,Design workshop has been moved to Friday,0
+87,ham,Design workshop will take place on campus,0
+88,ham,Design workshop is confirmed for next week,0
+89,ham,Design workshop is cancelled this morning,0
+90,ham,Design workshop has a new schedule,0
+91,ham,Class presentation starts tomorrow at ten,0
+92,ham,Class presentation is scheduled for Monday,0
+93,ham,Class presentation has moved to room five,0
+94,ham,Class presentation will be held after lunch,0
+95,ham,Class presentation starts at noon today,0
+96,ham,Class presentation has been moved to Friday,0
+97,ham,Class presentation will take place on campus,0
+98,ham,Class presentation is confirmed for next week,0
+99,ham,Class presentation is cancelled this morning,0
+100,ham,Class presentation has a new schedule,0
+101,ham,Staff training starts tomorrow at ten,0
+102,ham,Staff training is scheduled for Monday,0
+103,ham,Staff training has moved to room five,0
+104,ham,Staff training will be held after lunch,0
+105,ham,Staff training starts at noon today,0
+106,ham,Staff training has been moved to Friday,0
+107,ham,Staff training will take place on campus,0
+108,ham,Staff training is confirmed for next week,0
+109,ham,Staff training is cancelled this morning,0
+110,ham,Staff training has a new schedule,0
+111,ham,Library tour starts tomorrow at ten,0
+112,ham,Library tour is scheduled for Monday,0
+113,ham,Library tour has moved to room five,0
+114,ham,Library tour will be held after lunch,0
+115,ham,Library tour starts at noon today,0
+116,ham,Library tour has been moved to Friday,0
+117,ham,Library tour will take place on campus,0
+118,ham,Library tour is confirmed for next week,0
+119,ham,Library tour is cancelled this morning,0
+120,ham,Library tour has a new schedule,0
+121,spam,Claim free cash click now,1
+122,spam,Claim free cash limited offer today,1
+123,spam,Claim free cash hurry before time runs out,1
+124,spam,Claim free cash redeem immediately,1
+125,spam,Claim free cash act now for free,1
+126,spam,Claim free cash click to claim today,1
+127,spam,Claim free cash offer expires tonight,1
+128,spam,Claim free cash enter the giveaway now,1
+129,spam,Claim free cash click for instant access,1
+130,spam,Claim free cash hurry last chance,1
+131,spam,Win a prize click now,1
+132,spam,Win a prize limited offer today,1
+133,spam,Win a prize hurry before time runs out,1
+134,spam,Win a prize redeem immediately,1
+135,spam,Win a prize act now for free,1
+136,spam,Win a prize click to claim today,1
+137,spam,Win a prize offer expires tonight,1
+138,spam,Win a prize enter the giveaway now,1
+139,spam,Win a prize click for instant access,1
+140,spam,Win a prize hurry last chance,1
+141,spam,Get a bonus click now,1
+142,spam,Get a bonus limited offer today,1
+143,spam,Get a bonus hurry before time runs out,1
+144,spam,Get a bonus redeem immediately,1
+145,spam,Get a bonus act now for free,1
+146,spam,Get a bonus click to claim today,1
+147,spam,Get a bonus offer expires tonight,1
+148,spam,Get a bonus enter the giveaway now,1
+149,spam,Get a bonus click for instant access,1
+150,spam,Get a bonus hurry last chance,1
+151,spam,Unlock exclusive rewards click now,1
+152,spam,Unlock exclusive rewards limited offer today,1
+153,spam,Unlock exclusive rewards hurry before time runs out,1
+154,spam,Unlock exclusive rewards redeem immediately,1
+155,spam,Unlock exclusive rewards act now for free,1
+156,spam,Unlock exclusive rewards click to claim today,1
+157,spam,Unlock exclusive rewards offer expires tonight,1
+158,spam,Unlock exclusive rewards enter the giveaway now,1
+159,spam,Unlock exclusive rewards click for instant access,1
+160,spam,Unlock exclusive rewards hurry last chance,1
+161,spam,Collect your jackpot click now,1
+162,spam,Collect your jackpot limited offer today,1
+163,spam,Collect your jackpot hurry before time runs out,1
+164,spam,Collect your jackpot redeem immediately,1
+165,spam,Collect your jackpot act now for free,1
+166,spam,Collect your jackpot click to claim today,1
+167,spam,Collect your jackpot offer expires tonight,1
+168,spam,Collect your jackpot enter the giveaway now,1
+169,spam,Collect your jackpot click for instant access,1
+170,spam,Collect your jackpot hurry last chance,1
+171,spam,Receive a gift card click now,1
+172,spam,Receive a gift card limited offer today,1
+173,spam,Receive a gift card hurry before time runs out,1
+174,spam,Receive a gift card redeem immediately,1
+175,spam,Receive a gift card act now for free,1
+176,spam,Receive a gift card click to claim today,1
+177,spam,Receive a gift card offer expires tonight,1
+178,spam,Receive a gift card enter the giveaway now,1
+179,spam,Receive a gift card click for instant access,1
+180,spam,Receive a gift card hurry last chance,1
+181,spam,Win instant money click now,1
+182,spam,Win instant money limited offer today,1
+183,spam,Win instant money hurry before time runs out,1
+184,spam,Win instant money redeem immediately,1
+185,spam,Win instant money act now for free,1
+186,spam,Win instant money click to claim today,1
+187,spam,Win instant money offer expires tonight,1
+188,spam,Win instant money enter the giveaway now,1
+189,spam,Win instant money click for instant access,1
+190,spam,Win instant money hurry last chance,1
+191,spam,Claim your voucher click now,1
+192,spam,Claim your voucher limited offer today,1
+193,spam,Claim your voucher hurry before time runs out,1
+194,spam,Claim your voucher redeem immediately,1
+195,spam,Claim your voucher act now for free,1
+196,spam,Claim your voucher click to claim today,1
+197,spam,Claim your voucher offer expires tonight,1
+198,spam,Claim your voucher enter the giveaway now,1
+199,spam,Claim your voucher click for instant access,1
+200,spam,Claim your voucher hurry last chance,1
+201,spam,Get free tickets click now,1
+202,spam,Get free tickets limited offer today,1
+203,spam,Get free tickets hurry before time runs out,1
+204,spam,Get free tickets redeem immediately,1
+205,spam,Get free tickets act now for free,1
+206,spam,Get free tickets click to claim today,1
+207,spam,Get free tickets offer expires tonight,1
+208,spam,Get free tickets enter the giveaway now,1
+209,spam,Get free tickets click for instant access,1
+210,spam,Get free tickets hurry last chance,1
+211,spam,Grab a big discount click now,1
+212,spam,Grab a big discount limited offer today,1
+213,spam,Grab a big discount hurry before time runs out,1
+214,spam,Grab a big discount redeem immediately,1
+215,spam,Grab a big discount act now for free,1
+216,spam,Grab a big discount click to claim today,1
+217,spam,Grab a big discount offer expires tonight,1
+218,spam,Grab a big discount enter the giveaway now,1
+219,spam,Grab a big discount click for instant access,1
+220,spam,Grab a big discount hurry last chance,1
+221,spam,Collect a cash prize click now,1
+222,spam,Collect a cash prize limited offer today,1
+223,spam,Collect a cash prize hurry before time runs out,1
+224,spam,Collect a cash prize redeem immediately,1
+225,spam,Collect a cash prize act now for free,1
+226,spam,Collect a cash prize click to claim today,1
+227,spam,Collect a cash prize offer expires tonight,1
+228,spam,Collect a cash prize enter the giveaway now,1
+229,spam,Collect a cash prize click for instant access,1
+230,spam,Collect a cash prize hurry last chance,1
+231,spam,Win a luxury holiday click now,1
+232,spam,Win a luxury holiday limited offer today,1
+233,spam,Win a luxury holiday hurry before time runs out,1
+234,spam,Win a luxury holiday redeem immediately,1
+235,spam,Win a luxury holiday act now for free,1
+236,spam,Win a luxury holiday click to claim today,1
+237,spam,Win a luxury holiday offer expires tonight,1
+238,spam,Win a luxury holiday enter the giveaway now,1
+239,spam,Win a luxury holiday click for instant access,1
+240,spam,Win a luxury holiday hurry last chance,1
